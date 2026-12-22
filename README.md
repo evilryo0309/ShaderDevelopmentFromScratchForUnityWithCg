@@ -1,1 +1,35 @@
-# ShaderDevelopmentFromScratchForUnityWithCg
+# Shader Development from Scratch for Unity with Cg
+
+> Chapter-by-chapter Unity shader practice in Cg/ShaderLab, from surface shaders to vertex and fragment shaders.
+
+Unity Shader 練習專案,2021 年 4 月提交。專案名稱是 "Shader Development from Scratch for Unity with Cg",內容依章節放在 `Assets/CH1` 到 `Assets/CH8`,共 49 個 shader。
+
+## 內容
+
+| 章節 | 主題 (依檔名) |
+|---|---|
+| CH1 | 第一個 surface shader |
+| CH2 | Properties 的各種型別 |
+| CH3 | 法線貼圖、反射、把法線顯示成顏色 |
+| CH4 | 內積、Rim、Cutoff |
+| CH5 | 光照模型,Lambert、Blinn、自訂光照、Standard PBR、Toon Ramp |
+| CH6 | Alpha、Blending、全像投影、樹葉與 Culling、Stencil Buffer |
+| CH7 | Vertex/Fragment shader,頂點著色、材質、光照、陰影 |
+| CH8 | 頂點擠出、描邊、玻璃、波浪、捲動貼圖、Plasma |
+
+## 學到的東西
+
+- 用 `#pragma surface` 寫 surface shader,以及用 `#pragma vertex` 和 `#pragma fragment` 寫 vertex/fragment shader。
+- 自訂光照模型。
+- 透明混合與 Stencil Buffer。
+- 在 vertex 階段移動頂點,做出描邊和波浪。
+
+## 技術
+
+Unity 2020.3.3f1、Cg/ShaderLab、少量 C#、Git LFS (`*.exr`)。
+
+## 執行方式
+
+1. 安裝 Git LFS 再 clone,`Assets/Common/MuirWoodWhiteBalanced.exr` 存在 LFS。
+2. 用 Unity 2020.3.3f1 開啟專案資料夾。
+3. 開啟各章節資料夾內的場景,例如 `Assets/CH6/CH6-40.Stencil Buffer.unity`。Build Settings 沒有設定場景。
