@@ -1,7 +1,11 @@
+import contextlib
+import io
+import runpy
 import tempfile
 import unittest
 from pathlib import Path
 
+import check_assets
 from check_assets import find_problems
 
 TEXTURE = "a" * 32
@@ -92,6 +96,56 @@ class FindProblems(unittest.TestCase):
         self.add("Poster.jpg", "f" * 32, "")
         self.assertEqual(
             find_problems(self.root), ["Assets/Poster.jpg: not listed in CREDITS.md"]
+        )
+
+    def test_reports_a_picture_inside_a_folder(self):
+        self.write("Assets/CH1.meta", f"guid: {'e' * 32}\n")
+        self.add("CH1/Poster.jpg", "f" * 32, "")
+        self.assertEqual(
+            find_problems(self.root),
+            ["Assets/CH1/Poster.jpg: not listed in CREDITS.md"],
+        )
+
+    def test_reports_every_asset_without_a_meta_file(self):
+        self.write("Assets/New.shader", "")
+        self.write("Assets/Old.shader", "")
+        self.assertEqual(
+            find_problems(self.root),
+            ["Assets/New.shader: no .meta file", "Assets/Old.shader: no .meta file"],
+        )
+
+    def test_reports_a_broken_reference_next_to_a_built_in_one(self):
+        self.add_scene(
+            "{fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}\n"
+            f"  m_Mesh: {{fileID: 4300000, guid: {'e' * 32}, type: 2}}"
+        )
+        self.assertEqual(
+            find_problems(self.root),
+            [f"Assets/Scene.unity: no file has guid {'e' * 32}"],
+        )
+
+    def run_script(self):
+        printed = io.StringIO()
+        with (
+            contextlib.chdir(self.root),
+            contextlib.redirect_stdout(printed),
+            self.assertRaises(SystemExit) as stopped,
+        ):
+            runpy.run_path(check_assets.__file__, run_name="__main__")
+        return int(stopped.exception.code), printed.getvalue()
+
+    def test_script_prints_ok_and_exits_0_when_nothing_is_wrong(self):
+        self.assertEqual(
+            self.run_script(),
+            (0, "OK: every reference resolves and every asset is credited\n"),
+        )
+
+    def test_script_prints_each_problem_and_exits_1(self):
+        self.write("Assets/New.shader", "")
+        self.write("Assets/Old.shader", "")
+        self.assertEqual(
+            self.run_script(),
+            (1, "Assets/New.shader: no .meta file\nAssets/Old.shader: no .meta file\n"),
         )
 
 
