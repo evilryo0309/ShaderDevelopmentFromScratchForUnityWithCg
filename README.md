@@ -4,7 +4,7 @@
 
 Unity Shader 練習專案,2021 年 4 月提交。專案名稱是 "Shader Development from Scratch for Unity with Cg",內容依章節放在 `Assets/CH1` 到 `Assets/CH8`,共 49 個 shader。
 
-這是跟著同名線上課程邊學邊做,用來練習與驗證所學的 repo。
+這是跟著 Penny de Byl (Holistic3D) 的線上課程 [Shader Development from Scratch for Unity with Cg](https://www.udemy.com/course/unity-shaders/) 邊學邊做,用來練習與驗證所學的 repo。課程的講義、圖片與模型不在目前的版本裡,場景改用自製或可自由使用的素材,來源與授權列在 [CREDITS.md](CREDITS.md)。
 
 ## 內容
 
@@ -28,10 +28,15 @@ Unity Shader 練習專案,2021 年 4 月提交。專案名稱是 "Shader Develop
 
 ## 技術
 
-Unity 2020.3.3f1、Cg/ShaderLab、少量 C#、Git LFS (`*.exr`)。
+Unity 2020.3.3f1、Cg/ShaderLab、少量 C#。自製素材由 Python 腳本產生。
 
 ## 執行方式
 
-1. 安裝 Git LFS 再 clone,`Assets/Common/MuirWoodWhiteBalanced.exr` 存在 LFS。
-2. 用 Unity 2020.3.3f1 開啟專案資料夾。
-3. 開啟各章節資料夾內的場景,例如 `Assets/CH6/CH6-40.Stencil Buffer.unity`。Build Settings 沒有設定場景。
+1. 用 Unity 2020.3.3f1 開啟專案資料夾。
+2. 開啟各章節資料夾內的場景,例如 `Assets/CH6/CH6-40.Stencil Buffer.unity`。Build Settings 沒有設定場景。
+
+## 素材工具
+
+- `uv run tools/make_assets.py` 重新產生自製的兔子模型與貼圖。
+- `python tools/check_assets.py` 檢查場景、材質與 prefab 的每個引用都找得到檔案,而且每個素材都列在 `CREDITS.md`。
+- 在 `tools` 資料夾執行 `uv run --with numpy --with pillow python -m unittest`,跑這兩支腳本的測試。
