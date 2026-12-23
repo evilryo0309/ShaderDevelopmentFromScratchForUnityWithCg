@@ -4,6 +4,8 @@
 
 Unity Shader 練習專案,2021 年 4 月提交。專案名稱是 "Shader Development from Scratch for Unity with Cg",內容依章節放在 `Assets/CH1` 到 `Assets/CH8`,共 49 個 shader。
 
+這是跟著同名線上課程邊學邊做,用來練習與驗證所學的 repo。
+
 ## 內容
 
 | 章節 | 主題 (依檔名) |
