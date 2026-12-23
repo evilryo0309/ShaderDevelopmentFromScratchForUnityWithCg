@@ -9,7 +9,7 @@ The shaders and scenes are exercises from **Shader Development from Scratch for 
 | File | What it is | Source | Licence |
 |---|---|---|---|
 | `Assets/Common/eso0932a.jpg` | The Milky Way panorama, 4000 x 2000, unchanged | Credit: ESO/S. Brunier, [eso0932a](https://www.eso.org/public/images/eso0932a/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), per the [ESO copyright page](https://www.eso.org/public/outreach/copyright/) |
-| `Assets/Common/photos_2015_09_18_fst_760stb7jnsr.jpg` | Photo of a brick wall, unchanged | [freestocktextures.com](https://freestocktextures.com/), named in the photo's own metadata | [CC0](https://freestocktextures.com/license/) |
+| `Assets/Common/photos_2015_09_18_fst_760stb7jnsr.jpg` | Photo of a brick wall, unchanged | [Brick Wall Renovated](https://freestocktextures.com/texture/brick-wall-renovated,760.html), on Free Stock Textures | [CC0](https://freestocktextures.com/license/) |
 
 ## Files made for this repo
 
