@@ -262,7 +262,7 @@ Transform:
 --- !u!1 &1694342264
 GameObject:
   m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 1306413142486574, guid: 09df32d15510946c1bd4325af6219685,
+  m_PrefabParentObject: {fileID: 1306413142486574, guid: 900b8cb7aeb505d2825ff684ac543a9b,
     type: 2}
   m_PrefabInternal: {fileID: 0}
   serializedVersion: 5
@@ -273,7 +273,7 @@ GameObject:
   - component: {fileID: 1694342269}
   - component: {fileID: 1694342268}
   m_Layer: 0
-  m_Name: Zombunny
+  m_Name: Bunny
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -282,7 +282,7 @@ GameObject:
 --- !u!23 &1694342265
 MeshRenderer:
   m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 23992262624320082, guid: 09df32d15510946c1bd4325af6219685,
+  m_PrefabParentObject: {fileID: 23992262624320082, guid: 900b8cb7aeb505d2825ff684ac543a9b,
     type: 2}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1694342264}
@@ -318,15 +318,15 @@ MeshRenderer:
 --- !u!33 &1694342266
 MeshFilter:
   m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 33168482517941834, guid: 09df32d15510946c1bd4325af6219685,
+  m_PrefabParentObject: {fileID: 33168482517941834, guid: 900b8cb7aeb505d2825ff684ac543a9b,
     type: 2}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1694342264}
-  m_Mesh: {fileID: 4300000, guid: 8d5d219e0922649ebad407ab0e56b446, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 13c814ca9e65917eb07561485ce73772, type: 2}
 --- !u!4 &1694342267
 Transform:
   m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 4993071210865136, guid: 09df32d15510946c1bd4325af6219685,
+  m_PrefabParentObject: {fileID: 4993071210865136, guid: 900b8cb7aeb505d2825ff684ac543a9b,
     type: 2}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1694342264}

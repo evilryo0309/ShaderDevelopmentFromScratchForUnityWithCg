@@ -1,0 +1,4 @@
+python tools/check_assets.py
+uv run --no-project --with numpy --with pillow python -m unittest discover -s tools
+uvx ruff check tools
+uvx ruff format --check tools
