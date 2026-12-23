@@ -22,7 +22,7 @@ GameObject:
   - component: {fileID: 33168482517941834}
   - component: {fileID: 23992262624320082}
   m_Layer: 0
-  m_Name: Zombunny
+  m_Name: Bunny
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -82,4 +82,4 @@ MeshFilter:
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1306413142486574}
-  m_Mesh: {fileID: 4300000, guid: 8d5d219e0922649ebad407ab0e56b446, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 13c814ca9e65917eb07561485ce73772, type: 2}

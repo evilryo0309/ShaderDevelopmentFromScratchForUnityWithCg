@@ -55,11 +55,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _myBump:
-        m_Texture: {fileID: 2800000, guid: a2fbfdf48354c36498cb5bc180bb7aa9, type: 3}
+        m_Texture: {fileID: 2800000, guid: 7149f4976edbbf0748b4e257ad0a1c57, type: 3}
         m_Scale: {x: 3, y: 3}
         m_Offset: {x: 0, y: 0}
     - _myCube:
-        m_Texture: {fileID: 8900000, guid: de78f930088fc194290da7400c89bfb5, type: 3}
+        m_Texture: {fileID: 8900000, guid: a143973e11e21668c91f7213d8f15f4c, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Floats:
