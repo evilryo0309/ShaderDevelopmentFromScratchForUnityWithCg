@@ -6,6 +6,10 @@ Unity Shader 練習專案,2021 年 4 月提交。專案名稱是 "Shader Develop
 
 這是跟著 Penny de Byl (Holistic3D) 的線上課程 [Shader Development from Scratch for Unity with Cg](https://www.udemy.com/course/unity-shaders/) 邊學邊做,用來練習與驗證所學的 repo。課程的講義、圖片與模型不在目前的版本裡,場景改用自製或可自由使用的素材,來源與授權列在 [CREDITS.md](CREDITS.md)。
 
+**[作品頁 Work page](https://evilryo0309.github.io/work/shader-development/)** · **[49 個 shader 的畫面 All 49 shaders](https://evilryo0309.github.io/shaders/)**
+
+![第六章的全像投影 shader，畫在兔子模型上 The hologram shader from chapter 6, on the bunny model](docs/holograms.webp)
+
 ## 內容
 
 | 章節 | 主題 (依檔名) |
